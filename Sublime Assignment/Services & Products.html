@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Lucky Pet Shop</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>    
+    
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #fff0f5;
+        }
+
+        
+.header {
+            background: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .logo {
+            color: #ff69b4;
+            font-size: 25px;
+            font-weight: bold;
+        }
+
+        .navbar a {
+            color: black;
+            margin: 10px;
+            text-decoration: none;
+        }
+
+        .navbar a:hover {
+            color: #ff69b4;
+        }
+
+        .navbar a:hover, .navbar a.active{
+            color: #ff69b4;
+        }
+        
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body{
+    background: #fff8f0;
+    text-align: center;
+}
+
+h2{
+    color: #754c24;
+    font-size: 32px;
+    margin: 40px 0 30px;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 20px;
+}
+
+.Products, .Services{
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px #ccc;
+    width: 250px;
+    transition: 0.3s;
+}
+
+.Products:hover, .Services:hover{
+    transform: translateY(-10px); /*photo ko upward thoe uploed pay */
+    box-shadow: 0 8px 18px #aaa;
+}
+
+img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.Services p{
+    color: #754c24;
+    font-size: 17px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.price{
+    color: #e67e22 !important; /*color more light*/
+}
+
+.text{
+    margin: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+button{
+    background: #a66b35;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button a{
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+button:hover{
+    background: #704214;
+    transform: scale(1.05);
+}
+
+footer {
+    background: lightcoral;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+        .socialIcons{
+            display: flex;
+            justify-content: center;
+        }
+
+        .socialIcons a{
+            text-decoration: none;
+            padding: 10px;
+            background: lightyellow;
+            margin: 10px;
+            
+        }
+
+        .socialIcons a i{
+            color: orange;
+        }
+
+        .socialIcons a:hover{
+            background: lightpink;
+        }
+
+        .socialIcons a:hover i{
+            color: darkred;
+        }
+
+</style>
+        
+    </style>
+	<header>
+
+    <div class="header">
+        <div class="logo">&#128062; Lucky Pet</div>
+
+        <div class="navbar">
+            <a href="index.html" class="active">Home</a>
+            <a href="Services & Products.html">Products & Services</a>
+            <a href="Pets.html">Pets</a>
+            <a href="About.html">About</a>
+            <a href="Contact.html">Contact</a>
+        </div>
+    </div>            
+    
+    <h2>&#128062; Our Products &#128062;</h2>
+
+<div class="container">
+
+    <div class="Products">
+        <img src="photo1/pet1.jpg">
+        <h3>Pet Accessories</h3>
+        <p>Everything your lovely pets need!</p>
+    </div>
+
+    <div class="Products">
+        <img src="photo1/pet2.jpg">
+        <h3>Pet Supplies</h3>
+        <p>Quality products for happy pets!</p>
+    </div>
+
+</div>
+
+<h2>&#10084; Our Services &#10084;</h2>
+
+<div class="container">
+
+    <div class="Services">
+        <img src="photo1/pet4.jpg">
+        <p>&#128054; Pet Grooming</p>
+        <p class="price">Only 25,000 MMK per pet</p>
+    </div>
+
+    <div class="Services">
+        <img src="photo1/pet5.jpg">
+        <p>&#128049; Pet Food Delivery</p>
+        <p class="price">Free Delivery for Everyone!</p>
+    </div>
+
+    <div class="Services">
+        <img src="photo1/pet3.jpg">
+        <p>&#128062; Pet Care Advice</p>
+        <p class="price">Pet Foods Start from 5,000 MMK</p>
+    </div>
+
+</div>
+
+<div class="text">
+
+    <button><a href="index.html">&#8592; Back</a></button>
+
+    <button><a href="Pets.html">Next Page &#8594;</a></button>
+
+</div>
+
+<footer>
+    <div class="footerContainer">
+
+        <div class="socialIcons">
+            <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.youtube.com/"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://telegram.org/"><i class="fa-brands fa-telegram"></i></a>
+        </div>
+
+        <div class="footerBottom">
+            <p>Copyright &copy; 2026; Pet Shop. All Rights Reserved.</p>
+            <p>Designed with &#10084; for Pet Lovers</p>
+        </div>
+
+    </div>
+</footer>
+
+</body>
+</html>
